@@ -210,7 +210,7 @@
         "iso:code":"SB-CH",
         "iso:id":"SB-CH",
         "unlc:id":"SB-CH",
-        "wd:id":"Q230468"
+        "wd:id":"Q399063"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"SB",
@@ -229,7 +229,7 @@
     "wof:lang_x_spoken":[
         "eng"
     ],
-    "wof:lastmodified":1695884812,
+    "wof:lastmodified":1796136281,
     "wof:name":"Choiseul",
     "wof:parent_id":85632591,
     "wof:placetype":"region",
